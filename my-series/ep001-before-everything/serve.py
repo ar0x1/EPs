@@ -34,12 +34,29 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def end_headers(self):
         self.send_header("Accept-Ranges", "bytes")
         self.send_header("Cache-Control", "no-store")
+        dl = getattr(self, "_dl", None)
+        if dl:
+            # /download/<file> forces an attachment (browser saves to disk
+            # instead of navigating away or silently doing nothing)
+            if dl == "ep001_final.mp4":
+                dl = "AROX-EP001-Before-Everything.mp4"
+            self.send_header(
+                "Content-Disposition", f'attachment; filename="{dl}"'
+            )
         super().end_headers()
 
     def log_message(self, fmt, *args):
         pass  # quiet
 
     def send_head(self):
+        # /download/<file> -> serve the file with an attachment header
+        # (end_headers adds Content-Disposition; filename cleaned there)
+        self._dl = None
+        req = self.path.split("?", 1)[0]
+        if req.startswith("/download/"):
+            name = re.sub(r"[^\w.\-]+", "_", req[len("/download/"):])
+            self._dl = name
+            self.path = "/" + name
         rng = self.headers.get("Range")
         path = self.translate_path(self.path)
         if not rng or not os.path.isfile(path):

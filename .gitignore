@@ -11,3 +11,6 @@ my-series/ep001-before-everything/clips/
 my-series/ep001-before-everything/qa/
 my-series/ep001-before-everything/cover_raw.png
 my-series/ep001-before-everything/ep001_cover_check.png
+
+# keep the EP001 deliverable in git (survives clean-branch switches)
+!my-series/ep001-before-everything/ep001_final.mp4
