@@ -1,0 +1,140 @@
+[
+  {
+    "label": "ep001 clip 01",
+    "idempotencyKey": "ep001-clip01",
+    "duration": 24,
+    "ratio": "9:16",
+    "audioGeneration": true,
+    "references": [
+      {
+        "ref": "material:1001",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1002",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1003",
+        "role": "reference_image"
+      }
+    ],
+    "promptFile": "/home/user/EPs/my-series/ep001-before-everything/prompts/clip01.txt",
+    "resolution": "1080x1920"
+  },
+  {
+    "label": "ep001 clip 02",
+    "idempotencyKey": "ep001-clip02",
+    "duration": 22,
+    "ratio": "9:16",
+    "audioGeneration": true,
+    "references": [
+      {
+        "ref": "material:1001",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1002",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1003",
+        "role": "reference_image"
+      }
+    ],
+    "promptFile": "/home/user/EPs/my-series/ep001-before-everything/prompts/clip02.txt",
+    "resolution": "1080x1920"
+  },
+  {
+    "label": "ep001 clip 03",
+    "idempotencyKey": "ep001-clip03",
+    "duration": 15,
+    "ratio": "9:16",
+    "audioGeneration": true,
+    "references": [
+      {
+        "ref": "material:1001",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1002",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1003",
+        "role": "reference_image"
+      }
+    ],
+    "promptFile": "/home/user/EPs/my-series/ep001-before-everything/prompts/clip03.txt",
+    "resolution": "1080x1920"
+  },
+  {
+    "label": "ep001 clip 04",
+    "idempotencyKey": "ep001-clip04",
+    "duration": 19,
+    "ratio": "9:16",
+    "audioGeneration": true,
+    "references": [
+      {
+        "ref": "material:1001",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1002",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1003",
+        "role": "reference_image"
+      }
+    ],
+    "promptFile": "/home/user/EPs/my-series/ep001-before-everything/prompts/clip04.txt",
+    "resolution": "1080x1920"
+  },
+  {
+    "label": "ep001 clip 05",
+    "idempotencyKey": "ep001-clip05",
+    "duration": 17,
+    "ratio": "9:16",
+    "audioGeneration": true,
+    "references": [
+      {
+        "ref": "material:1001",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1002",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1003",
+        "role": "reference_image"
+      }
+    ],
+    "promptFile": "/home/user/EPs/my-series/ep001-before-everything/prompts/clip05.txt",
+    "resolution": "1080x1920"
+  },
+  {
+    "label": "ep001 clip 06",
+    "idempotencyKey": "ep001-clip06",
+    "duration": 21,
+    "ratio": "9:16",
+    "audioGeneration": true,
+    "references": [
+      {
+        "ref": "material:1001",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1002",
+        "role": "reference_image"
+      },
+      {
+        "ref": "material:1003",
+        "role": "reference_image"
+      }
+    ],
+    "promptFile": "/home/user/EPs/my-series/ep001-before-everything/prompts/clip06.txt",
+    "resolution": "1080x1920"
+  }
+]

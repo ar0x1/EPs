@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+
+# Generated episode media — regenerable via the committed scripts
+# (kept in the workspace / live-preview server, not in Git)
+*.wav
+*.mp4
+my-series/ep001-before-everything/keyframes/
+my-series/ep001-before-everything/clips/
+my-series/ep001-before-everything/qa/
+my-series/ep001-before-everything/cover_raw.png
+my-series/ep001-before-everything/ep001_cover_check.png

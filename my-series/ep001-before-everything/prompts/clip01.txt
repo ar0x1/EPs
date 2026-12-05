@@ -1,0 +1,32 @@
+Create a continuous 24-second cosmic fantasy anime scene. Follow the exact shot pacing, comedic timing and emotional rhythm below, with smooth scene continuity from shot to shot. Slow-burn mythic grandeur, premium theatrical anime, deep emotional mystery, cinematic stillness that erupts into light.
+Reference mapping: @material:1001 = character sheet of the THE MOTHER OF CREATION (use only this design: face, hair, outfit, shoes). @material:1002 = character sheet of the THE SECOND BEING (use only this design: face, hair, outfit, shoes). @material:1003 = character sheet of the THE THIRD BEING (use only this design: face, hair, outfit, shoes). The sheets are design references only — never show the sheet layout, white background, panels or any text from them.
+
+Maintain exact character consistency throughout all shots —
+The THE MOTHER OF CREATION (@material:1001): very long wavy silver-white hair falling past her waist with faint strands of glowing antique gold, warm gold-amber eyes with a soft ring of light around the iris, gentle serene oval face, long lashes, fair luminous skin with a faint pearlescent glow; floor-length flowing white gown with pale-gold trim and tiny constellation-like gold speckles, sheer wide sleeves, bare feet, a soft halo of warm golden light behind her head. Calm, tender, quietly radiant: gentle half-smile, hands often held over her heart, speaks softly but with the quiet authority of origin. Same design in every frame.
+The THE SECOND BEING (@material:1002): sharp noble masculine features, long straight jet-black hair with silver-white tips falling past his shoulders, piercing ice-silver eyes with a faint starlight glint, pale skin; charcoal-black cosmic robe with a silver-grey layered collar and subtle antique-gold star embroidery, silver chain belt, dark boots, a thin silver circlet across his forehead. Quiet, observant, deeply feeling beneath a still exterior: steady gaze, small controlled expressions, carries silent weight. Same design in every frame.
+The THE THIRD BEING (@material:1003): long straight hair the colour of deep violet-black fading to silver-grey at the tips, sharp pale grey-violet eyes with a thin gold ring around the iris, elegant angular face, cool porcelain skin; layered obsidian-dark gown with violet inner lining, a silver crescent ornament at her collar, pointed silver ear cuffs, dark silver-trimmed boots. Proud, watchful, hungry for acknowledgment: chin raised, arms often crossed, a knowing sideways smile that rarely reaches her eyes. Same design in every frame.
+
+STYLE: 2D Japanese anime feature-film style, crisp sharp lineart, rich thick-paint cel shading with strong highlights and deep shadows, painterly cosmic backgrounds, dramatic rim light, volumetric god rays, cinematic depth of field, deep black and charcoal void, silver-white light, restrained antique-gold accents, star bloom, ethereal glow, high-quality theatrical anime key animation, consistent character models, full controlled color. EVERYTHING including all backgrounds must be hand-drawn 2D anime — no photorealism, no live action, no 3D render.
+VOICES & AUDIO: All dialogue is spoken in natural ENGLISH by anime voice actors with clear lip-sync. THE MOTHER OF CREATION: warm gentle alto, soft-spoken, reverent and kind, carries quiet grief and infinite patience. THE SECOND BEING: low calm baritone, measured and gentle, quietly intense, holds emotion in check until it matters. THE THIRD BEING: cool clear mezzo, precise diction, velvet with an edge. Epic cosmic orchestral score: deep sub-bass drones, ethereal choir pads, sustained strings, shimmering celesta; cinematic trailer SFX — deep booms, reverse risers, glass chimes, soft light whooshes.
+Preserve continuity of the setting: the endless pre-creative void: pure deep black, faint drifting charcoal dust motes, no horizon, no light source, absolute emptiness — consistent palette and lighting across the entire scene.
+
+FOCUS: absolute void, nothingness, silence, first hint of mystery, a single spark arriving
+
+CHARACTER DESIGN:
+THE MOTHER OF CREATION — not yet visible — only the promise of light
+THE SECOND BEING — not yet visible — only the promise of light
+THE THIRD BEING — not yet visible — only the promise of light
+[0s – 7.63s] SHOT 1 — THE NOTHING. Extreme wide shot: the endless pre-creative void — pure deep black with only the faintest drifting charcoal dust motes, no horizon, no light, absolute emptiness.
+Dialogue: Narrator (deep mythic baritone, reverent, slow): "Before time... before space... before the existence of anything... there was nothing."
+SFX: deep sub-bass hum fading in, empty void wind. Camera: imperceptible slow drift forward.
+[7.63s – 15.81s] SHOT 2 — SILENCE UNBROKEN. Wide shot: the same void, absolutely still, charcoal dust frozen mid-air, the darkness deeper than before.
+Dialogue: Narrator (quiet, almost a whisper): "No beginning. No ending. No light. No darkness. Only an endless, silent void."
+SFX: void hum holds, faint cold air. Camera: static, breathing vignette.
+[15.81s – 24s] SHOT 3 — THE SPARK. Wide shot: far in the center of the void, a single tiny gold-white spark appears — motionless, alone, impossibly small against the emptiness.
+Dialogue: Narrator (hushed, awed): "Until... a single spark appeared. Tiny. Motionless. Alone."
+SFX: one pure glass chime, hum cuts to near silence. Camera: slow push-in toward the spark.
+
+FINAL VISUAL: the tiny gold-white spark hanging alone in absolute black, the push-in still carrying us toward it.
+On-screen ending mood: held breath — something impossible is about to happen.
+NO SUBTITLES. NO ON-SCREEN TEXT OR CAPTIONS. NO SPEECH BUBBLES. NO CHARACTER-SHEET LAYOUT, WHITE PANELS, GRIDS OR LABELS IN FRAME.
+All narration must exist only as natural English voice-over audio. The final video must look like a clean 2D anime episode with purely visual storytelling and no visible written text anywhere in the frame. Mythic, premium, emotionally resonant; camera framing always cinematic and tasteful.
