@@ -1,0 +1,282 @@
+{
+  "id": "ep001",
+  "title": "Before Everything",
+  "premise": "Before time and space, a single spark breaks an endless void — and three primordial beings open their eyes.",
+  "hook": "there was nothing... until a single spark appeared ✦",
+  "clips": [
+    {
+      "duration": 24,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 0,
+      "focus": "absolute void, nothingness, silence, first hint of mystery, a single spark arriving",
+      "arcs": {
+        "mother": "not yet visible — only the promise of light",
+        "mc": "not yet visible — only the promise of light",
+        "sister": "not yet visible — only the promise of light"
+      },
+      "shots": [
+        {
+          "t": [0, 7.63],
+          "title": "THE NOTHING",
+          "action": "Extreme wide shot: the endless pre-creative void — pure deep black with only the faintest drifting charcoal dust motes, no horizon, no light, absolute emptiness.",
+          "dialogue": "Narrator (deep mythic baritone, reverent, slow): \"Before time... before space... before the existence of anything... there was nothing.\"",
+          "sfx": "deep sub-bass hum fading in, empty void wind",
+          "camera": "imperceptible slow drift forward"
+        },
+        {
+          "t": [7.63, 15.81],
+          "title": "SILENCE UNBROKEN",
+          "action": "Wide shot: the same void, absolutely still, charcoal dust frozen mid-air, the darkness deeper than before.",
+          "dialogue": "Narrator (quiet, almost a whisper): \"No beginning. No ending. No light. No darkness. Only an endless, silent void.\"",
+          "sfx": "void hum holds, faint cold air",
+          "camera": "static, breathing vignette"
+        },
+        {
+          "t": [15.81, 24],
+          "title": "THE SPARK",
+          "action": "Wide shot: far in the center of the void, a single tiny gold-white spark appears — motionless, alone, impossibly small against the emptiness.",
+          "dialogue": "Narrator (hushed, awed): \"Until... a single spark appeared. Tiny. Motionless. Alone.\"",
+          "sfx": "one pure glass chime, hum cuts to near silence",
+          "camera": "slow push-in toward the spark"
+        }
+      ],
+      "final_visual": "the tiny gold-white spark hanging alone in absolute black, the push-in still carrying us toward it.",
+      "ending_mood": "held breath — something impossible is about to happen."
+    },
+    {
+      "duration": 22,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 0,
+      "focus": "the spark that was never born, silence breaking, first light spreading through nothingness",
+      "arcs": {
+        "mother": "not yet visible — she IS the origin the light carries",
+        "mc": "not yet visible — born from the same beginning",
+        "sister": "not yet visible — shares the same origin"
+      },
+      "shots": [
+        {
+          "t": [0, 4.45],
+          "title": "IT SIMPLY EXISTED",
+          "action": "Macro close-up: the spark alone, perfectly still, a perfect gold-white point with delicate diffraction needles, neither burning nor pulsing — simply existing.",
+          "dialogue": "Narrator (low, certain): \"It was neither created nor born. It simply... existed.\"",
+          "sfx": "near-total silence, a single deep heartbeat",
+          "camera": "locked static macro"
+        },
+        {
+          "t": [4.45, 7.88],
+          "title": "SILENCE BROKEN",
+          "action": "Close-up: the spark blazes awake — brilliant silver-white core erupting into gold rays that pierce the void in every direction.",
+          "dialogue": "Narrator (rising): \"And with its existence, the silence was broken.\"",
+          "sfx": "reverse riser resolving into a bright shimmer swell",
+          "camera": "quick pull-back as the light explodes outward"
+        },
+        {
+          "t": [7.88, 22],
+          "title": "LIGHT SPREADS",
+          "action": "Wide shot: waves of silver-white light ripple outward from the spark through the endless nothingness, awakening faint luminous filaments and forces that had never existed before.",
+          "dialogue": "Narrator (awe-struck, building): \"The spark began to shine. Its light spread through the endless nothingness... awakening forces that had never existed before.\"",
+          "sfx": "expanding light-wave whoosh, rising choir pad, crystalline chimes multiplying",
+          "camera": "slow rising pull-back revealing the scale of the spreading light"
+        }
+      ],
+      "final_visual": "a vast bloom of silver-white light filling the frame, filaments of energy reaching outward in every direction.",
+      "ending_mood": "wonder — creation has started and it cannot be stopped."
+    },
+    {
+      "duration": 15,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "existence taking shape, space unfolding, stars igniting across the darkness",
+      "arcs": {
+        "mother": "the light itself begins to carry her presence",
+        "mc": "the light begins to take form",
+        "sister": "the light begins to take form"
+      },
+      "shots": [
+        {
+          "t": [0, 5.32],
+          "title": "SPACE UNFOLDS",
+          "action": "Wide shot: ribbons of pale light weave together as space itself unfolds — charcoal nebula clouds part and depth appears where there was none.",
+          "dialogue": "Narrator (reverent): \"From that first spark... existence began to take shape.\"",
+          "sfx": "deep harmonic unfolding, low orchestral swell",
+          "camera": "slow dolly forward through the weaving light"
+        },
+        {
+          "t": [5.32, 9.61],
+          "title": "LIGHT EMERGES",
+          "action": "Wide shot: bands of silver-white light ignite in sequence across the darkness, pushing back the void.",
+          "dialogue": "Narrator (clear, declarative): \"Space unfolded. Light emerged.\"",
+          "sfx": "layered ignition crackles, string swell",
+          "camera": "lateral track following the igniting bands"
+        },
+        {
+          "t": [9.61, 15],
+          "title": "COUNTLESS STARS",
+          "action": "Grand wide shot: countless stars bloom across the endless darkness like flowers of light, a newborn universe stretching to infinity — then everything holds, waiting.",
+          "dialogue": "Narrator (building to a hush): \"Countless stars began to form across the endless darkness. And then...\"",
+          "sfx": "star-bloom chimes cascading, music drops to a held suspended chord",
+          "camera": "slow pull-out to the full panorama, then hold"
+        }
+      ],
+      "final_visual": "the full panorama of the newborn starfield, everything suspended on the held chord.",
+      "ending_mood": "anticipation — the universe has a sky now, but it is not finished."
+    },
+    {
+      "duration": 19,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "three primordial presences emerging from the first light, mystery, destiny",
+      "arcs": {
+        "mother": "first silhouette in the first light — carrying the origin of creation, serene and radiant",
+        "mc": "second silhouette — powerful, calm, born from the same beginning",
+        "sister": "third silhouette — watchful, proud, sharing the same origin"
+      },
+      "shots": [
+        {
+          "t": [0, 8.0],
+          "title": "THE FIRST",
+          "action": "Medium wide shot: from the first light, a mysterious feminine presence takes shape as a radiant backlit silhouette — long flowing hair, a gown of light, a warm golden halo — carrying the origin of creation.",
+          "dialogue": "Narrator (reverent, slow): \"Three existences emerged from the first light. The first — a mysterious feminine presence, carrying the origin of creation.\"",
+          "sfx": "warm choir bloom, soft golden shimmer",
+          "camera": "slow push-in toward the radiant silhouette"
+        },
+        {
+          "t": [8.0, 12.34],
+          "title": "THE SECOND",
+          "action": "Medium wide shot: a powerful masculine presence emerges beside her — a tall backlit silhouette with long hair and a silver circlet, calm and immense, born from the same beginning.",
+          "dialogue": "Narrator (strong, grounded): \"The second — a powerful masculine presence, born from the same beginning.\"",
+          "sfx": "low bronze swell, distant cosmic wind",
+          "camera": "slow lateral drift revealing him from behind her light"
+        },
+        {
+          "t": [12.34, 19],
+          "title": "THE THIRD",
+          "action": "Medium wide shot: another mysterious feminine presence emerges — a sharper silhouette with long straight hair and a crescent glint at her collar, sharing the same origin, watching the other two.",
+          "dialogue": "Narrator (mysterious, softer): \"The third — another mysterious feminine presence, sharing the same origin.\"",
+          "sfx": "cool silver chime with a faint dissonant undertone",
+          "camera": "slow push-in that stops just short of her face"
+        }
+      ],
+      "final_visual": "the third presence in silhouette, her gaze angled toward the first two, the dissonant chime hanging in the air.",
+      "ending_mood": "mystery — three destinies are now standing in one light."
+    },
+    {
+      "duration": 17,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "three beings, three destinies connected before time, eyes opening to a newborn universe",
+      "arcs": {
+        "mother": "opens her eyes — gold-amber, reflecting the universe she began",
+        "mc": "opens his eyes — ice-silver, steady and searching",
+        "sister": "opens her eyes — grey-violet, sharp and watching"
+      },
+      "shots": [
+        {
+          "t": [0, 7.75],
+          "title": "THREE BEINGS",
+          "action": "Grand wide shot: three silhouettes stand together in the cosmic dawn — one warm gold, one silver-blue, one violet — small against the newborn light.",
+          "dialogue": "Narrator (measured, declarative): \"Three beings. Three primordial existences.\"",
+          "sfx": "full choir chord, deep resonance",
+          "camera": "static wide, symmetrical, mythic composition"
+        },
+        {
+          "t": [7.75, 11.85],
+          "title": "THREE DESTINIES",
+          "action": "Symbolic close shot: three streams of light — white-gold, silver-blue, violet — weave together into one braid against the void, connected before time itself.",
+          "dialogue": "Narrator (soft, fated): \"Three destinies... connected before time itself.\"",
+          "sfx": "braiding light shimmer, three chimes resolving into one",
+          "camera": "slow push-in on the intertwining threads"
+        },
+        {
+          "t": [11.85, 12.73],
+          "title": "HER EYES OPEN",
+          "action": "Extreme close-up: a gold-amber eye opens — a ring of light around the iris — and the newborn universe is reflected in it.",
+          "dialogue": "Narrator (rising): \"They opened their eyes...\"",
+          "sfx": "soft breath, warm chime",
+          "camera": "locked extreme close-up"
+        },
+        {
+          "t": [12.73, 13.61],
+          "title": "HIS EYES OPEN",
+          "action": "Extreme close-up: an ice-silver eye opens with a starlight glint, calm and immense, reflecting the stars.",
+          "dialogue": "Narrator (continuing): \"...to a universe...\"",
+          "sfx": "cool bell tone",
+          "camera": "locked extreme close-up"
+        },
+        {
+          "t": [13.61, 14.5],
+          "title": "HER EYES OPEN",
+          "action": "Extreme close-up: a pale grey-violet eye with a thin gold ring opens — sharp, watchful — then the starfield burns beyond it.",
+          "dialogue": "Narrator (finishing, hushed): \"...that had only just begun.\"",
+          "sfx": "silver chime with the faint dissonant undertone returning",
+          "camera": "locked close-up"
+        },
+        {
+          "t": [14.5, 17],
+          "title": "A UNIVERSE BORN",
+          "action": "Grand wide shot: the newborn starfield burning in silence, holding on the suspended chord as the three chimes fade into one note.",
+          "dialogue": "",
+          "sfx": "held suspended chord, one long silver chime",
+          "camera": "very slow pull-out, then hold"
+        }
+      ],
+      "final_visual": "the starfield burning in silence, one held note hanging over it.",
+      "ending_mood": "awakening — they are real now, and so is everything they will do."
+    },
+    {
+      "duration": 21,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "what awaited them, foreshadow of loss and war, the beginning of everything",
+      "arcs": {
+        "mother": "stands at the edge of the newborn universe, unaware of the sacrifice her light will one day demand",
+        "mc": "gazes out at what he cannot yet imagine — searching will become his fate",
+        "sister": "stands half a step apart from the other two, already watching them, already wanting"
+      },
+      "shots": [
+        {
+          "t": [0, 4.2],
+          "title": "WHAT AWAITED THEM",
+          "action": "Wide shot from behind: the three figures stand at the edge of the newborn cosmos, looking out over seas of stars that have only just begun to burn.",
+          "dialogue": "Narrator (quiet, ominous softness): \"But none of them knew what awaited them.\"",
+          "sfx": "cold high wind over the choir, faint distant rumble",
+          "camera": "slow push-in past the three toward the infinite stars"
+        },
+        {
+          "t": [4.2, 7.6],
+          "title": "WHAT THEY WOULD BECOME",
+          "action": "Same vantage, darker: a creeping eclipse shadow bleeds in from the edges of the frame, the starlight dimming — the three unaware as the void gathers at the borders.",
+          "dialogue": "Narrator (lower): \"None of them knew what they would become.\"",
+          "sfx": "sub-bass drop, choir thins, one low war-drum pulse",
+          "camera": "slow push-in with the darkness closing at the edges"
+        },
+        {
+          "t": [7.6, 13.5],
+          "title": "WHAT IT WOULD BRING",
+          "action": "Grand pull-out: the camera rises to a god's-eye panorama of the newborn universe — three tiny figures at its edge, love and loss and war already written in the light around them.",
+          "dialogue": "Narrator (building, full voice): \"And none of them could imagine what their existence would one day bring.\"",
+          "sfx": "full orchestral and choir swell, deep trailer boom",
+          "camera": "rising pull-out to god's-eye view"
+        },
+        {
+          "t": [13.5, 17.5],
+          "title": "BEGINNING OF EVERYTHING",
+          "action": "Ultra-wide: the universe glows in the black, the three presences almost lost in its scale — beautiful, fragile, about to be torn apart.",
+          "dialogue": "Narrator (final, resonant): \"This was the beginning of everything.\"",
+          "sfx": "choir resolves, one long golden chime",
+          "camera": "very slow pull-out, then hold"
+        },
+        {
+          "t": [17.5, 21],
+          "title": "TO BE CONTINUED",
+          "action": "The cosmos slowly sinks into black, star by star, until only a faint memory of the spark's gold glow remains — then clean post-production typography fades in: TO BE CONTINUED...",
+          "dialogue": "",
+          "sfx": "all falls away to a single sustained sub-bass note, then silence",
+          "camera": "fade to deep black"
+        }
+      ],
+      "final_visual": "deep black with one faint gold glow and the TO BE CONTINUED end card.",
+      "ending_mood": "the hook — everything is about to go wrong, and we have to see how."
+    }
+  ]
+}
