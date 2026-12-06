@@ -56,5 +56,34 @@
    "encode": "h264 crf23 1080x1920 30fps + aac 192k"
   },
   "notes": "Animated-feel upgrade: every frame composited in Python (eased camera + sine drift + breathing rotation + procedural FX). Joins pixel-verified 10/10; motion-energy test min delta 7.8 on locked shots. crf23 chosen to stay under GitHub 100MB limit (animated grain is bitrate-heavy)."
+ },
+ {
+  "id": "ep001-002",
+  "title": "Before Everything & The First Breath (Merge Cut)",
+  "premise": "Fast-cut merge of EP001 + EP002 into one continuous ~2 minute story: nothing -> spark -> light -> three beings awaken -> creation, possibility and the unknown awaken -> the cosmos breathes.",
+  "hook": "two episodes, one breath ✦",
+  "clips": 11,
+  "seconds": 119,
+  "credits_spent": 0,
+  "date": "2026-12-06",
+  "language": "English",
+  "ratio": "9:16",
+  "pipeline": "episode re-cut: 11 speech-safe segments (clip boundaries + cross-correlation-measured narration windows), atempo 1.5-1.7x speech / 1.8-2.2x visuals, xfade+acrossfade 0.25s joins, loudnorm linear",
+  "sheets": [
+   "mother",
+   "mc",
+   "sister"
+  ],
+  "views": null,
+  "final": {
+   "video": "merge-ep001-ep002/ep001_002_merged.mp4",
+   "cover": "merge-ep001-ep002/ep001_002_joins.jpg",
+   "caption": null,
+   "seconds": 119.1,
+   "loudness_lufs": -13.9,
+   "true_peak_dbtp": -1.3,
+   "encode": "h264 crf23 1080x1920 30fps + aac 192k"
+  },
+  "notes": "All narration verbatim (speed 1.5-1.7x, wording untouched): EP001 clip-boundary cuts land in measured silence; EP002 NARR1/2/3 windows pinned by cross-correlation (24.005/80.005/109.005s onsets). Joins sheet ep001_002_joins.jpg. build_merge.py is the full pipeline."
  }
 ]
