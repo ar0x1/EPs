@@ -1,0 +1,298 @@
+{
+  "id": "ep002",
+  "title": "The First Breath",
+  "premise": "Continuing directly from the first light: the three primordial beings look upon the newborn universe — and one by one, creation, possibility and something unknown awaken within them.",
+  "hook": "her light travels... and stars awaken wherever it touches \u2726",
+  "clips": [
+    {
+      "duration": 24,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "continuity with EP001 ending: three tiny figures at the edge of the newborn cosmos; the first being raises her hand and a gentle wave of light flows from her fingertips",
+      "arcs": {
+        "mother": "studies the young universe, then slowly raises her hand — light gathers at her fingertips",
+        "mc": "stands at her right, silent, watching the cosmos take shape",
+        "sister": "stands apart slightly, watching the same horizon"
+      },
+      "final_visual": "the wave of light leaving her fingertips, sweeping outward across the darkness.",
+      "ending_mood": "hushed reverence — creation is about to move.",
+      "shots": [
+        {
+          "t": [0, 6],
+          "title": "THE FIRST BREATH",
+          "action": "Extreme wide shot, continuity with the previous episode's final frame: three small backlit silhouettes — gold, silver-blue and violet rims — stand at the edge of the newborn cosmos, seas of fresh stars before them, slow imperceptible camera drift, newborn universe breathing with faint light.",
+          "dialogue": null,
+          "sfx": "soft starfield shimmer",
+          "camera": "locked extreme wide with imperceptible push drift"
+        },
+        {
+          "t": [6, 12],
+          "title": "A YOUNG UNIVERSE",
+          "action": "Wide shot of the young universe: countless newborn stars twinkling unevenly, two faint galaxies slowly taking shape, charcoal nebula clouds drifting — the cosmos still young, silent and incomplete, sparse and fragile.",
+          "dialogue": null,
+          "sfx": "distant glass chimes, slow stellar twinkle",
+          "camera": "slow lateral pan across the newborn starfield"
+        },
+        {
+          "t": [12, 17],
+          "title": "SHE RAISES HER HAND",
+          "action": "Medium shot of the first being: she slowly raises one hand toward the cosmos, a mysterious feminine backlit silhouette, silver-white light gathering along her fingertips, gown and hair drifting as if underwater, quiet determination.",
+          "dialogue": null,
+          "sfx": "soft rising whoosh, light gathering",
+          "camera": "slow push-in toward her raised hand"
+        },
+        {
+          "t": [17, 24],
+          "title": "WAVE OF LIGHT",
+          "action": "Close to medium: a gentle wave of light flows from her fingertips — a luminous ribbon of silver-white and pale gold sweeping outward across the darkness, its leading edge blooming softly, the void ahead still dark and waiting.",
+          "dialogue": null,
+          "sfx": "wide gentle whoosh, shimmering light travel",
+          "camera": "tracking with the wave as it travels outward"
+        }
+      ]
+    },
+    {
+      "duration": 20,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "wherever her light travels stars awaken and cosmic dust gathers into new worlds; she watches with quiet wonder; narrator speaks of the power to create",
+      "arcs": {
+        "mother": "her wave ignites stars and gathers worlds; she watches everything with quiet wonder",
+        "mc": "in the background, drawn toward her light",
+        "sister": "at the far edge of frame, observing"
+      },
+      "final_visual": "soft light lingering around the first being as the creation ripples away.",
+      "ending_mood": "warm awe — a gentle power revealed.",
+      "shots": [
+        {
+          "t": [0, 6],
+          "title": "STARS AWAKEN",
+          "action": "The wave of light passes across the darkness and wherever it travels stars ignite one after another in its wake — tiny silver-white points flaring to life along the ribbon's path, the wave continuing outward.",
+          "dialogue": "Narrator (deep mythic baritone, reverent, slow): \"At the beginning of existence, three beings opened their eyes.\"",
+          "sfx": "star ignition chimes in sequence",
+          "camera": "following the wave, slight rise"
+        },
+        {
+          "t": [6, 11],
+          "title": "WORLDS FORM",
+          "action": "Clouds of cosmic dust gather and compress — a new world begins to form at the center of a swirling pale disc, rings of light condensing into a small planet silhouette, gold-white glow blossoming around it.",
+          "dialogue": "Narrator (deep mythic baritone, reverent, slow): \"But among them... one carried something extraordinary. The power to create.\"",
+          "sfx": "dust gathering swell, warm chime",
+          "camera": "slow orbit around the forming world"
+        },
+        {
+          "t": [11, 16],
+          "title": "QUIET WONDER",
+          "action": "Close shot of the first being watching her own creation: head slightly tilted, soft gold-white light playing across her silhouette, the newborn stars reflected in the glow around her — quiet wonder, no triumph, only awe.",
+          "dialogue": null,
+          "sfx": "soft warm chime, gentle shimmer",
+          "camera": "slow push-in"
+        },
+        {
+          "t": [16, 20],
+          "title": "LINGERING LIGHT",
+          "action": "Medium shot: she slowly lowers her hand, ribbons of pale light lingering and fading around her fingertips, drifting star-dust motes floating upward, the universe continuing to sparkle quietly around her.",
+          "dialogue": null,
+          "sfx": "airy shimmer fading",
+          "camera": "gentle pull-back"
+        }
+      ]
+    },
+    {
+      "duration": 20,
+      "cast": ["mother", "mc"],
+      "setting": 1,
+      "focus": "the second being watches her silently, extends his hand, a small star appears above his palm, flickers and begins to shine; she turns toward him",
+      "arcs": {
+        "mother": "his star's light feels inexplicably familiar; she turns toward him",
+        "mc": "watches her, then extends his hand — a star forms above his palm, flickers, grows brighter",
+        "sister": null
+      },
+      "final_visual": "the small star steady and bright above his palm as their eyes meet across the light.",
+      "ending_mood": "quiet wonder between two beings — no words needed.",
+      "shots": [
+        {
+          "t": [0, 5],
+          "title": "HE WATCHES",
+          "action": "Over-the-shoulder shot from behind the second being: he watches her silently, her lingering light in the distance, then his gaze lifts toward the newly forming universe and turns back toward her — a tall masculine silhouette with silver circlet rim-light.",
+          "dialogue": null,
+          "sfx": "low soft drone, intimate stillness",
+          "camera": "slow rack of attention, subtle push"
+        },
+        {
+          "t": [5, 11],
+          "title": "STAR ABOVE PALM",
+          "action": "Medium shot: he slowly extends his hand, palm upward — a small star appears above it, flickering uncertainly like a candle catching, silver-blue light spilling between his fingers and under-lighting his silhouette, the star stuttering then holding.",
+          "dialogue": null,
+          "sfx": "glass chime ignition, soft flicker crackle",
+          "camera": "slow push-in on the palm"
+        },
+        {
+          "t": [11, 16],
+          "title": "IT SHINES",
+          "action": "Close shot: the star above his palm grows brighter and begins to shine steadily, rays of silver-white light unfolding, illuminating the underside of his silhouette — calm, immense, certain.",
+          "dialogue": null,
+          "sfx": "rising shimmer, warm bloom chime",
+          "camera": "slow tilt up from palm to the shining star"
+        },
+        {
+          "t": [16, 20],
+          "title": "SHE TURNS",
+          "action": "Medium shot: the first being turns toward him, her silhouette catching his star's silver-blue light on one side and her own gold-white glow on the other — the moment of recognition, movement slow and deliberate.",
+          "dialogue": null,
+          "sfx": "soft whoosh of her turn, chime",
+          "camera": "slow lateral move with her turn"
+        }
+      ]
+    },
+    {
+      "duration": 16,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "they look at each other — something unspoken connects them; meanwhile the third being watches from a short distance and discovers the energy within herself",
+      "arcs": {
+        "mother": "meets his gaze; an unspoken connection passes between them",
+        "mc": "holds her gaze across the small star's light",
+        "sister": "watches from a short distance, then feels her own power stir"
+      },
+      "final_visual": "violet energy beginning to gather around the third being's hands.",
+      "ending_mood": "intimate stillness — then a new power stirs.",
+      "shots": [
+        {
+          "t": [0, 5],
+          "title": "NO WORDS",
+          "action": "Two-shot: the two beings face each other with the small star's light between them, looking at each other for a long moment — no words spoken, silhouettes perfectly still, the universe quiet around them.",
+          "dialogue": null,
+          "sfx": "held breath, faint heartbeat",
+          "camera": "locked two-shot, imperceptible push"
+        },
+        {
+          "t": [5, 9],
+          "title": "UNspoken",
+          "action": "Symbolic close shot: a thin thread of light — pale gold meeting silver-blue — drifts like a breath between the two silhouettes, weaving once and dissolving into sparkles: something unspoken connecting them.",
+          "dialogue": null,
+          "sfx": "soft dual chime, gentle heartbeat",
+          "camera": "slow drift along the thread"
+        },
+        {
+          "t": [9, 13],
+          "title": "THE THIRD WATCHES",
+          "action": "Wide shot: at a short distance, the third being watches the two of them — a sharper violet-rimmed silhouette apart from the pair, her posture still, the growing universe stretched out behind her.",
+          "dialogue": null,
+          "sfx": "cool chime, distant shimmer",
+          "camera": "slow pull to include her in the frame"
+        },
+        {
+          "t": [13, 16],
+          "title": "HER POWER STIRS",
+          "action": "Medium shot of the third being: she looks down at her own hands as violet-grey energy begins to gather between them — thin luminous filaments curling upward, she discovers the force within herself.",
+          "dialogue": null,
+          "sfx": "rising cool shimmer, soft crackle",
+          "camera": "slow push-in on her hands"
+        }
+      ]
+    },
+    {
+      "duration": 19,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "the third being's wave creates a magnificent cosmic formation; the three stand together each carrying a different force — Creation, Possibility, and something yet unknown; narrator speaks of intertwined destinies",
+      "arcs": {
+        "mother": "Creation — her gold light holds the new worlds",
+        "mc": "Possibility — his silver star hangs ready above his palm",
+        "sister": "something yet unknown — her violet formation turns slowly, unlike anything around them"
+      },
+      "final_visual": "the three standing together, three distinct forces pulsing in balance.",
+      "ending_mood": "mythic unity — three destinies, one silence.",
+      "shots": [
+        {
+          "t": [0, 6],
+          "title": "MAGNIFICENT FORMATION",
+          "action": "Grand wide shot: a wave of violet-silver power emerges from the third being and sweeps upward, creating a magnificent cosmic formation — a slowly rotating spiral of luminous filaments and newborn lights unlike anything else around them.",
+          "dialogue": "Narrator (deep mythic baritone, reverent, slow): \"They were the first. They had no past to remember... no future to understand.\"",
+          "sfx": "rising riser into formation, deep soft boom",
+          "camera": "crane up following the formation"
+        },
+        {
+          "t": [6, 11],
+          "title": "THREE FORCES",
+          "action": "Grand wide shot: the three beings stand together in a row against the newborn cosmos — a warm gold glow around the first, a silver star above the second, a violet rotating formation beside the third, each force distinct.",
+          "dialogue": "Narrator (deep mythic baritone, reverent, slow): \"Only an endless universe waiting to be shaped.\"",
+          "sfx": "war drum pulse, three-part shimmer",
+          "camera": "slow push-in on the trio"
+        },
+        {
+          "t": [11, 16],
+          "title": "DESTINIES INTERTWINE",
+          "action": "Medium wide: the three forces pulse in rhythm — Creation's gold worlds, Possibility's silver star, the unknown violet formation — their lights breathing together as faint interconnecting threads appear between them.",
+          "dialogue": "Narrator (deep mythic baritone, reverent, slow): \"And somewhere, deep within that infinite silence... Their destinies had already begun to intertwine.\"",
+          "sfx": "three chimes in sequence, soft undercurrent",
+          "camera": "slow arc around the three"
+        },
+        {
+          "t": [16, 19],
+          "title": "TOGETHER",
+          "action": "Held wide shot: the three stand together in balance, forces humming quietly, universe stretching endlessly behind them — unity before the pull-away, everything still and complete for one breath.",
+          "dialogue": null,
+          "sfx": "sustained warm chord, faint shimmer",
+          "camera": "locked, breathing push"
+        }
+      ]
+    },
+    {
+      "duration": 21,
+      "cast": ["mother", "mc", "sister"],
+      "setting": 1,
+      "focus": "camera pulls away — the three become tiny before an unimaginably vast universe; narrator delivers the closing lines; cosmos sinks toward black and the endcard arrives",
+      "arcs": {
+        "mother": "a small warm light among the stars",
+        "mc": "a small silver light among the stars",
+        "sister": "a small violet light among the stars"
+      },
+      "final_visual": "the universe glowing alone in the black, then fading to the endcard.",
+      "ending_mood": "the first breath taken — everything still to come.",
+      "shots": [
+        {
+          "t": [0, 5],
+          "title": "PULL AWAY",
+          "action": "The camera pulls away fast and smooth: the three figures shrink rapidly to tiny points of gold, silver and violet light at the edge of the frame as more and more of the cosmos comes into view.",
+          "dialogue": null,
+          "sfx": "wide whoosh of departure",
+          "camera": "rapid smooth pull-out"
+        },
+        {
+          "t": [5, 10],
+          "title": "UNIMAGINABLY VAST",
+          "action": "God's-eye panorama: the universe revealed at scale — spiral arms of newborn stars, vast charcoal nebulae, thousands of lights — the three now almost invisible, a single gold-white glow at its rim.",
+          "dialogue": null,
+          "sfx": "deep subdrop, vast airy swell",
+          "camera": "continued slow pull and rise"
+        },
+        {
+          "t": [10, 14],
+          "title": "FIRST BREATH",
+          "action": "Ultra-wide: the whole universe glows once like a slow breath — a gentle wave of light passing through its spiral arms and fading, darkness settling softly at the edges.",
+          "dialogue": "Narrator (deep mythic baritone, reverent, slow): \"This was their first breath.\"",
+          "sfx": "one warm chime, breathing shimmer",
+          "camera": "locked ultra-wide, breathing glow"
+        },
+        {
+          "t": [14, 18],
+          "title": "ONLY BEGINNING",
+          "action": "Ultra-wide: across the cosmos, stars ignite in a slow travelling ripple — the universe awakening in waves, points of light blooming one after another into the far dark.",
+          "dialogue": "Narrator (deep mythic baritone, reverent, slow): \"And the universe... was only beginning to awaken.\"",
+          "sfx": "sequence of glass chimes across the stereo field",
+          "camera": "very slow drift outward"
+        },
+        {
+          "t": [18, 21],
+          "title": "TO BE CONTINUED",
+          "action": "The cosmos sinks toward black, star by star dimming from the edges inward, until only the faint memory of the first light remains — then clean darkness for the endcard.",
+          "dialogue": null,
+          "sfx": "fading shimmer, soft subdrop to silence",
+          "camera": "hold as the light dies away"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+Create a continuous 21-second cosmic fantasy anime scene. Follow the exact shot pacing, comedic timing and emotional rhythm below, with smooth scene continuity from shot to shot. Slow-burn mythic grandeur, premium theatrical anime, deep emotional mystery, cinematic stillness that erupts into light.
+Reference mapping: @material:1001 = character sheet of the THE MOTHER OF CREATION (use only this design: face, hair, outfit, shoes). @material:1002 = character sheet of the THE SECOND BEING (use only this design: face, hair, outfit, shoes). @material:1003 = character sheet of the THE THIRD BEING (use only this design: face, hair, outfit, shoes). The sheets are design references only — never show the sheet layout, white background, panels or any text from them.
+
+Maintain exact character consistency throughout all shots —
+The THE MOTHER OF CREATION (@material:1001): very long wavy silver-white hair falling past her waist with faint strands of glowing antique gold, warm gold-amber eyes with a soft ring of light around the iris, gentle serene oval face, long lashes, fair luminous skin with a faint pearlescent glow; floor-length flowing white gown with pale-gold trim and tiny constellation-like gold speckles, sheer wide sleeves, bare feet, a soft halo of warm golden light behind her head. Calm, tender, quietly radiant: gentle half-smile, hands often held over her heart, speaks softly but with the quiet authority of origin. Same design in every frame.
+The THE SECOND BEING (@material:1002): sharp noble masculine features, long straight jet-black hair with silver-white tips falling past his shoulders, piercing ice-silver eyes with a faint starlight glint, pale skin; charcoal-black cosmic robe with a silver-grey layered collar and subtle antique-gold star embroidery, silver chain belt, dark boots, a thin silver circlet across his forehead. Quiet, observant, deeply feeling beneath a still exterior: steady gaze, small controlled expressions, carries silent weight. Same design in every frame.
+The THE THIRD BEING (@material:1003): long straight hair the colour of deep violet-black fading to silver-grey at the tips, sharp pale grey-violet eyes with a thin gold ring around the iris, elegant angular face, cool porcelain skin; layered obsidian-dark gown with violet inner lining, a silver crescent ornament at her collar, pointed silver ear cuffs, dark silver-trimmed boots. Proud, watchful, hungry for acknowledgment: chin raised, arms often crossed, a knowing sideways smile that rarely reaches her eyes. Same design in every frame.
+
+STYLE: 2D Japanese anime feature-film style, crisp sharp lineart, rich thick-paint cel shading with strong highlights and deep shadows, painterly cosmic backgrounds, dramatic rim light, volumetric god rays, cinematic depth of field, deep black and charcoal void, silver-white light, restrained antique-gold accents, star bloom, ethereal glow, high-quality theatrical anime key animation, consistent character models, full controlled color. EVERYTHING including all backgrounds must be hand-drawn 2D anime — no photorealism, no live action, no 3D render.
+VOICES & AUDIO: All dialogue is spoken in natural ENGLISH by anime voice actors with clear lip-sync. THE MOTHER OF CREATION: warm gentle alto, soft-spoken, reverent and kind, carries quiet grief and infinite patience. THE SECOND BEING: low calm baritone, measured and gentle, quietly intense, holds emotion in check until it matters. THE THIRD BEING: cool clear mezzo, precise diction, velvet with an edge. Epic cosmic orchestral score: deep sub-bass drones, ethereal choir pads, sustained strings, shimmering celesta; cinematic trailer SFX — deep booms, reverse risers, glass chimes, soft light whooshes.
+Preserve continuity of the setting: the newborn cosmos: silver-white starlight, brilliant gold-white spark glow, charcoal nebula clouds, ribbons of pale light, vast depth — consistent palette and lighting across the entire scene.
+
+FOCUS: camera pulls away — the three become tiny before an unimaginably vast universe; narrator delivers the closing lines; cosmos sinks toward black and the endcard arrives
+
+CHARACTER DESIGN:
+THE MOTHER OF CREATION — a small warm light among the stars
+THE SECOND BEING — a small silver light among the stars
+THE THIRD BEING — a small violet light among the stars
+[0s – 5s] SHOT 1 — PULL AWAY. The camera pulls away fast and smooth: the three figures shrink rapidly to tiny points of gold, silver and violet light at the edge of the frame as more and more of the cosmos comes into view.
+Dialogue: No spoken dialogue.
+SFX: wide whoosh of departure. Camera: rapid smooth pull-out.
+[5s – 10s] SHOT 2 — UNIMAGINABLY VAST. God's-eye panorama: the universe revealed at scale — spiral arms of newborn stars, vast charcoal nebulae, thousands of lights — the three now almost invisible, a single gold-white glow at its rim.
+Dialogue: No spoken dialogue.
+SFX: deep subdrop, vast airy swell. Camera: continued slow pull and rise.
+[10s – 14s] SHOT 3 — FIRST BREATH. Ultra-wide: the whole universe glows once like a slow breath — a gentle wave of light passing through its spiral arms and fading, darkness settling softly at the edges.
+Dialogue: Narrator (deep mythic baritone, reverent, slow): "This was their first breath."
+SFX: one warm chime, breathing shimmer. Camera: locked ultra-wide, breathing glow.
+[14s – 18s] SHOT 4 — ONLY BEGINNING. Ultra-wide: across the cosmos, stars ignite in a slow travelling ripple — the universe awakening in waves, points of light blooming one after another into the far dark.
+Dialogue: Narrator (deep mythic baritone, reverent, slow): "And the universe... was only beginning to awaken."
+SFX: sequence of glass chimes across the stereo field. Camera: very slow drift outward.
+[18s – 21s] SHOT 5 — TO BE CONTINUED. The cosmos sinks toward black, star by star dimming from the edges inward, until only the faint memory of the first light remains — then clean darkness for the endcard.
+Dialogue: No spoken dialogue.
+SFX: fading shimmer, soft subdrop to silence. Camera: hold as the light dies away.
+
+FINAL VISUAL: the universe glowing alone in the black, then fading to the endcard.
+On-screen ending mood: the first breath taken — everything still to come.
+NO SUBTITLES. NO ON-SCREEN TEXT OR CAPTIONS. NO SPEECH BUBBLES. NO CHARACTER-SHEET LAYOUT, WHITE PANELS, GRIDS OR LABELS IN FRAME.
+All narration must exist only as natural English voice-over audio. The final video must look like a clean 2D anime episode with purely visual storytelling and no visible written text anywhere in the frame. Mythic, premium, emotionally resonant; camera framing always cinematic and tasteful.
