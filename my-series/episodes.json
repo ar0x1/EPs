@@ -1,27 +1,60 @@
 [
-  {
-    "id": "ep001",
-    "title": "Before Everything",
-    "premise": "Before time and space, a single spark breaks an endless void — and three primordial beings open their eyes.",
-    "hook": "there was nothing... until a single spark appeared ✦",
-    "clips": 6,
-    "seconds": 118,
-    "credits_spent": 0,
-    "date": "2026-12-05",
-    "language": "English",
-    "ratio": "9:16",
-    "pipeline": "anime-series-maker skill; Arena image + speech generation (Renoise MCP unavailable); ffmpeg Ken Burns + dissolves; numpy BGM/SFX",
-    "sheets": ["mother", "mc", "sister"],
-    "views": null,
-    "final": {
-      "video": "ep001-before-everything/ep001_final.mp4",
-      "cover": "ep001-before-everything/ep001_cover.png",
-      "caption": "ep001-before-everything/caption.md",
-      "seconds": 118.03,
-      "loudness_lufs": -14.3,
-      "true_peak_dbtp": -1.5,
-      "encode": "h264 crf20 1080x1920 30fps + aac 192k"
-    },
-    "notes": "Series premiere. Narration sync drives shot timing. Three silhouette reveals; eyes-open montage is the cliffhanger beat. All 6 clips QA'd frame-exact; all 5 joins pixel-verified."
-  }
+ {
+  "id": "ep001",
+  "title": "Before Everything",
+  "premise": "Before time and space, a single spark breaks an endless void — and three primordial beings open their eyes.",
+  "hook": "there was nothing... until a single spark appeared ✦",
+  "clips": 6,
+  "seconds": 118,
+  "credits_spent": 0,
+  "date": "2026-12-05",
+  "language": "English",
+  "ratio": "9:16",
+  "pipeline": "anime-series-maker skill; Arena image + speech generation (Renoise MCP unavailable); ffmpeg Ken Burns + dissolves; numpy BGM/SFX",
+  "sheets": [
+   "mother",
+   "mc",
+   "sister"
+  ],
+  "views": null,
+  "final": {
+   "video": "ep001-before-everything/ep001_final.mp4",
+   "cover": "ep001-before-everything/ep001_cover.png",
+   "caption": "ep001-before-everything/caption.md",
+   "seconds": 118.03,
+   "loudness_lufs": -14.3,
+   "true_peak_dbtp": -1.5,
+   "encode": "h264 crf20 1080x1920 30fps + aac 192k"
+  },
+  "notes": "Series premiere. Narration sync drives shot timing. Three silhouette reveals; eyes-open montage is the cliffhanger beat. All 6 clips QA'd frame-exact; all 5 joins pixel-verified."
+ },
+ {
+  "id": "ep002",
+  "title": "The First Breath",
+  "premise": "Continuing directly from the first light: the three primordial beings look upon the newborn universe — and creation, possibility and something unknown awaken within them.",
+  "hook": "her light travels... and stars awaken wherever it touches ✦",
+  "clips": 6,
+  "seconds": 120,
+  "credits_spent": 0,
+  "date": "2026-12-06",
+  "language": "English",
+  "ratio": "9:16",
+  "pipeline": "anime-series-maker skill; Arena image + speech generation; per-frame Python compositor v2 (eased camera, micro-drift, rotation, particle stars, light waves, threads, vortex, animated grain) + ffmpeg mux; numpy BGM/SFX",
+  "sheets": [
+   "mother",
+   "mc",
+   "sister"
+  ],
+  "views": null,
+  "final": {
+   "video": "ep002-the-first-breath/ep002_final.mp4",
+   "cover": "ep002-the-first-breath/ep002_cover.png",
+   "caption": "ep002-the-first-breath/caption.md",
+   "seconds": 120.0,
+   "loudness_lufs": -14.0,
+   "true_peak_dbtp": -1.4,
+   "encode": "h264 crf23 1080x1920 30fps + aac 192k"
+  },
+  "notes": "Animated-feel upgrade: every frame composited in Python (eased camera + sine drift + breathing rotation + procedural FX). Joins pixel-verified 10/10; motion-energy test min delta 7.8 on locked shots. crf23 chosen to stay under GitHub 100MB limit (animated grain is bitrate-heavy)."
+ }
 ]
