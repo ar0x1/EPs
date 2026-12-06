@@ -1,0 +1,35 @@
+Create a continuous 16-second cosmic fantasy anime scene. Follow the exact shot pacing, comedic timing and emotional rhythm below, with smooth scene continuity from shot to shot. Slow-burn mythic grandeur, premium theatrical anime, deep emotional mystery, cinematic stillness that erupts into light.
+Reference mapping: @material:1001 = character sheet of the THE MOTHER OF CREATION (use only this design: face, hair, outfit, shoes). @material:1002 = character sheet of the THE SECOND BEING (use only this design: face, hair, outfit, shoes). @material:1003 = character sheet of the THE THIRD BEING (use only this design: face, hair, outfit, shoes). The sheets are design references only — never show the sheet layout, white background, panels or any text from them.
+
+Maintain exact character consistency throughout all shots —
+The THE MOTHER OF CREATION (@material:1001): very long wavy silver-white hair falling past her waist with faint strands of glowing antique gold, warm gold-amber eyes with a soft ring of light around the iris, gentle serene oval face, long lashes, fair luminous skin with a faint pearlescent glow; floor-length flowing white gown with pale-gold trim and tiny constellation-like gold speckles, sheer wide sleeves, bare feet, a soft halo of warm golden light behind her head. Calm, tender, quietly radiant: gentle half-smile, hands often held over her heart, speaks softly but with the quiet authority of origin. Same design in every frame.
+The THE SECOND BEING (@material:1002): sharp noble masculine features, long straight jet-black hair with silver-white tips falling past his shoulders, piercing ice-silver eyes with a faint starlight glint, pale skin; charcoal-black cosmic robe with a silver-grey layered collar and subtle antique-gold star embroidery, silver chain belt, dark boots, a thin silver circlet across his forehead. Quiet, observant, deeply feeling beneath a still exterior: steady gaze, small controlled expressions, carries silent weight. Same design in every frame.
+The THE THIRD BEING (@material:1003): long straight hair the colour of deep violet-black fading to silver-grey at the tips, sharp pale grey-violet eyes with a thin gold ring around the iris, elegant angular face, cool porcelain skin; layered obsidian-dark gown with violet inner lining, a silver crescent ornament at her collar, pointed silver ear cuffs, dark silver-trimmed boots. Proud, watchful, hungry for acknowledgment: chin raised, arms often crossed, a knowing sideways smile that rarely reaches her eyes. Same design in every frame.
+
+STYLE: 2D Japanese anime feature-film style, crisp sharp lineart, rich thick-paint cel shading with strong highlights and deep shadows, painterly cosmic backgrounds, dramatic rim light, volumetric god rays, cinematic depth of field, deep black and charcoal void, silver-white light, restrained antique-gold accents, star bloom, ethereal glow, high-quality theatrical anime key animation, consistent character models, full controlled color. EVERYTHING including all backgrounds must be hand-drawn 2D anime — no photorealism, no live action, no 3D render.
+VOICES & AUDIO: All dialogue is spoken in natural ENGLISH by anime voice actors with clear lip-sync. THE MOTHER OF CREATION: warm gentle alto, soft-spoken, reverent and kind, carries quiet grief and infinite patience. THE SECOND BEING: low calm baritone, measured and gentle, quietly intense, holds emotion in check until it matters. THE THIRD BEING: cool clear mezzo, precise diction, velvet with an edge. Epic cosmic orchestral score: deep sub-bass drones, ethereal choir pads, sustained strings, shimmering celesta; cinematic trailer SFX — deep booms, reverse risers, glass chimes, soft light whooshes.
+Preserve continuity of the setting: the newborn cosmos: silver-white starlight, brilliant gold-white spark glow, charcoal nebula clouds, ribbons of pale light, vast depth — consistent palette and lighting across the entire scene.
+
+FOCUS: they look at each other — something unspoken connects them; meanwhile the third being watches from a short distance and discovers the energy within herself
+
+CHARACTER DESIGN:
+THE MOTHER OF CREATION — meets his gaze; an unspoken connection passes between them
+THE SECOND BEING — holds her gaze across the small star's light
+THE THIRD BEING — watches from a short distance, then feels her own power stir
+[0s – 5s] SHOT 1 — NO WORDS. Two-shot: the two beings face each other with the small star's light between them, looking at each other for a long moment — no words spoken, silhouettes perfectly still, the universe quiet around them.
+Dialogue: No spoken dialogue.
+SFX: held breath, faint heartbeat. Camera: locked two-shot, imperceptible push.
+[5s – 9s] SHOT 2 — UNSPOKEN. Symbolic close shot: a thin thread of light — pale gold meeting silver-blue — drifts like a breath between the two silhouettes, weaving once and dissolving into sparkles: something unspoken connecting them.
+Dialogue: No spoken dialogue.
+SFX: soft dual chime, gentle heartbeat. Camera: slow drift along the thread.
+[9s – 13s] SHOT 3 — THE THIRD WATCHES. Wide shot: at a short distance, the third being watches the two of them — a sharper violet-rimmed silhouette apart from the pair, her posture still, the growing universe stretched out behind her.
+Dialogue: No spoken dialogue.
+SFX: cool chime, distant shimmer. Camera: slow pull to include her in the frame.
+[13s – 16s] SHOT 4 — HER POWER STIRS. Medium shot of the third being: she looks down at her own hands as violet-grey energy begins to gather between them — thin luminous filaments curling upward, she discovers the force within herself.
+Dialogue: No spoken dialogue.
+SFX: rising cool shimmer, soft crackle. Camera: slow push-in on her hands.
+
+FINAL VISUAL: violet energy beginning to gather around the third being's hands.
+On-screen ending mood: intimate stillness — then a new power stirs.
+NO SUBTITLES. NO ON-SCREEN TEXT OR CAPTIONS. NO SPEECH BUBBLES. NO CHARACTER-SHEET LAYOUT, WHITE PANELS, GRIDS OR LABELS IN FRAME.
+All narration must exist only as natural English voice-over audio. The final video must look like a clean 2D anime episode with purely visual storytelling and no visible written text anywhere in the frame. Mythic, premium, emotionally resonant; camera framing always cinematic and tasteful.

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AROX · EP002 — The First Breath</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#050507; color:#e8e6e1;
+         font-family: Georgia, 'Times New Roman', serif;
+         display:flex; flex-direction:column; align-items:center; padding:28px 16px 60px; }
+  .brand { letter-spacing:.55em; font-size:15px; color:#c9cdd4; text-transform:uppercase; margin:6px 0 2px; }
+  h1 { font-size:clamp(26px,5vw,40px); margin:6px 0 4px; color:#ecca60; letter-spacing:.14em; font-weight:700; }
+  .ep { letter-spacing:.4em; font-size:12px; color:#8a8f98; text-transform:uppercase; margin-bottom:22px; }
+  .rule { width:220px; height:1px; background:linear-gradient(90deg,transparent,#d4af37,transparent); margin:0 0 26px; }
+  video { width:min(430px,92vw); border-radius:10px; box-shadow:0 18px 60px rgba(0,0,0,.75); background:#000; }
+  .row { display:flex; gap:14px; flex-wrap:wrap; justify-content:center; margin-top:22px; }
+  a.btn { text-decoration:none; color:#0a0a0c; background:#ecca60; padding:11px 22px; border-radius:999px;
+          font-family:system-ui,sans-serif; font-size:14px; font-weight:600; letter-spacing:.04em; }
+  a.btn.ghost { background:transparent; color:#ecca60; border:1px solid #d4af37; }
+  .meta { margin-top:30px; font-family:system-ui,sans-serif; font-size:12.5px; color:#6d727a; text-align:center; line-height:1.8; }
+  .meta b { color:#9aa0a8; font-weight:600; }
+</style>
+</head>
+<body>
+  <div class="brand">A R O X</div>
+  <h1>BEFORE EVERYTHING</h1>
+  <div class="ep">Episode 002 · Original Anime Series</div>
+  <div class="rule"></div>
+
+  <video controls preload="metadata" poster="ep002_cover.png">
+    <source src="ep002_final.mp4" type="video/mp4">
+    Your browser cannot play this file.
+  </video>
+
+  <div class="row">
+    <a class="btn" id="dlbtn" href="download/ep002_final.mp4" target="_blank" rel="noopener">⬇ Download MP4</a>
+    <a class="btn ghost" href="ep002_cover.png" target="_blank" rel="noopener">Cover</a>
+    <a class="btn ghost" href="caption.md" target="_blank" rel="noopener">Caption</a>
+    <a class="btn ghost" href="ep001_master_joins.jpg" target="_blank" rel="noopener">Cut sheet</a>
+  </div>
+  <div class="meta" style="margin-top:14px">
+    Nothing happened? Right-click the download button → <b>“Open link in new tab”</b> —
+    or use the <b>file viewer</b> in the chat (video → download icon).
+  </div>
+  <script>
+    // Fallback: sandboxed preview frames often swallow plain downloads.
+    // If a normal click produces no new tab within 1.2s, open the
+    // attachment URL ourselves (still a user-gesture-initiated open).
+    (function () {
+      var btn = document.getElementById('dlbtn');
+      var url = btn.getAttribute('href');
+      var opened = false;
+      btn.addEventListener('click', function () {
+        opened = false;
+        setTimeout(function () {
+          if (!opened) window.open(url, '_blank', 'noopener');
+        }, 1200);
+      });
+      window.addEventListener('focus', function () { opened = true; });
+      window.addEventListener('blur', function () { opened = true; });
+    })();
+  </script>
+
+  <div class="meta">
+    <b>1:58</b> · 1080×1920 · 30 fps · −14.3 LUFS · 6 clips · 21 keyframes<br>
+    Series bible: <b>my-series/series.json</b> · Skill: <b>anime-series-maker</b>
+  </div>
+</body>
+</html>
